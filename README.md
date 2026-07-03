@@ -1,4 +1,20 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋</h1>
+
+![image](https://github.com/user-attachments/assets/39cbe2a0-d53d-4033-b783-a7a5f416cb2a)
+
+
+
+<h1 align="center">About me</h1>
+<p align="left">I'm SoulReaper A Bot , Minecraft and website developer ! 
+<p align="left">i like breaking things and then making them better
+
+
+## Things I am passionate about
+
+- Bot :robot:
+- Private source 🔏 :octocat:
+- And MineCraft Development...
+
 
 <!--
 **SoulReaper367/SoulReaper367** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
