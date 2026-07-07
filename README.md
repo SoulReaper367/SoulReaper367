@@ -6,7 +6,7 @@
 
 <h1 align="center">About me</h1>
 <p align="left">I'm SoulReaper A Bot , Minecraft and website developer ! 
-<p align="left">i like breaking things and then making them better
+<p align="left">i like breaking things and then making them work better
 
 
 ## Things I am passionate about
@@ -15,7 +15,7 @@
 - Private source 🔏 :octocat:
 - And MineCraft Development...
 
-
+**more info:** https://iamsoulreaper.netlify.app/#about
 <!--
 **SoulReaper367/SoulReaper367** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
